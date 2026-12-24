@@ -8,6 +8,10 @@
 репозиторий — учебный пример llm-wiki, собранной на основе руководства.
 Материалы распространяются с сохранением атрибуции авторства.
 
+Изображения на странице [с примерами](knowledge/content/image-examples.md) взяты
+с Wikimedia Commons, это общественное достояние. Авторы и адреса файлов — в
+[описании источника](raw/2026-12-23-public-domain-images/README.md).
+
 ## Версии
 
 - llm-wiki: ветка `dev`, commit
@@ -22,7 +26,7 @@
 
 | Путь | Содержание |
 | --- | --- |
-| [raw/](raw/README.md) | Снимки `docs/` из smm-bible без изменений |
+| [raw/](raw/README.md) | Снимки `docs/` из smm-bible и изображения с Wikimedia Commons без изменений |
 | [knowledge/](knowledge/index.md) | Страницы знаний, глоссарий и журнал изменений |
 | `.agents/skills/` | Навыки `wiki-query`, `wiki-ingest`, `wiki-update`, `wiki-lint` |
 | `bin/wiki/` | CLI механических проверок и обновления набора |
